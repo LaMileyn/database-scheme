@@ -1,5 +1,18 @@
 {
   "app": {
     "name": "ERD Studio"
+  },
+  "header": {
+    "nav": {
+      "actions": "Действия",
+      "edit": "Изменение",
+      "view": "Вид",
+      "help": "Помощь"
+    },
+    "actions": {
+      "copyLink": "Копировать ссылку",
+      "profile": "Профиль",
+      "signIn": "Войти"
+    }
   }
 }

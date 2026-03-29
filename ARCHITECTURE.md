@@ -183,26 +183,31 @@ src/
 │   └── editor/                  # Редактор диаграммы
 │       ├── EditorPage.tsx
 │       └── components/
-│           ├── sidebar/         # Левая панель (компонует features)
-│           │   ├── Sidebar.tsx
-│           │   ├── TableList/
-│           │   │   ├── TableList.tsx
-│           │   │   └── TableListItem.tsx
-│           │   └── TableEditor/
-│           │       ├── TableEditor.tsx
-│           │       ├── ColumnRow.tsx
-│           │       └── AddColumnButton.tsx
-│           ├── toolbar/         # Верхняя панель (экспорт, диалект, zoom controls)
-│           │   └── Toolbar.tsx
-│           └── canvas/          # React Flow обёртка
-│               ├── DiagramCanvas.tsx
-│               ├── nodes/
-│               │   └── TableNode.tsx
-│               └── edges/
-│                   └── RelationshipEdge.tsx
+│           ├── canvas/          # React Flow обёртка
+│           │   ├── DiagramCanvas.tsx
+│           │   ├── nodes/
+│           │   │   └── TableNode.tsx
+│           │   └── edges/
+│           │       └── RelationshipEdge.tsx
+│           └── toolbar/         # Zoom controls, диалект, экспорт
+│               └── Toolbar.tsx
 │
 ├── shared/
-│   ├── components/              # UI-примитивы (Button, Input, Modal, ...)
+│   ├── layout/
+│   │   └── EditorLayout.tsx     # Header + Sidebar + canvas slot
+│   ├── components/
+│   │   ├── Header/              # Верхнее меню (название диаграммы, действия)
+│   │   │   └── Header.tsx
+│   │   ├── Sidebar/             # Левая панель (таблицы, навигация)
+│   │   │   ├── Sidebar.tsx
+│   │   │   ├── TableList/
+│   │   │   │   ├── TableList.tsx
+│   │   │   │   └── TableListItem.tsx
+│   │   │   └── TableEditor/
+│   │   │       ├── TableEditor.tsx
+│   │   │       ├── ColumnRow.tsx
+│   │   │       └── AddColumnButton.tsx
+│   │   └── ui/                  # Примитивы (Button, Input, Modal, ...)
 │   ├── hooks/                   # Утилитарные хуки (useDebounce, useLocalStorage)
 │   ├── utils/                   # Чистые утилиты (cn, formatDate, generateId)
 │   └── types/                   # Общие TypeScript типы (Dialect, DBDialect enum)

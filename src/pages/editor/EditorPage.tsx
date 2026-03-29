@@ -1,3 +1,5 @@
+import { EditorLayout } from '../../shared/layout/EditorLayout';
+
 export const EditorPage = () => {
-    return <div>Editor</div>;
+  return <EditorLayout>Canvas</EditorLayout>;
 };
