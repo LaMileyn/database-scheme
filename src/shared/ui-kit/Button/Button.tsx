@@ -10,14 +10,20 @@ export interface ButtonProps
   rightSlot?: ReactNode;
   loading?: boolean;
   fullWidth?: boolean;
+  direction?: 'horizontal' | 'vertical';
 }
 
 export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
-  ({ text, leftSlot, rightSlot, loading, variant, size, fullWidth, className, disabled, ...props }, ref) => (
+  ({ text, leftSlot, rightSlot, loading, variant, size, fullWidth, direction = 'horizontal', className, disabled, ...props }, ref) => (
     <button
       ref={ref}
       disabled={disabled ?? loading}
-      className={cn(buttonVariants({ variant, size }), fullWidth && 'w-full', className)}
+      className={cn(
+        buttonVariants({ variant, size }),
+        direction === 'vertical' && 'flex-col h-auto',
+        fullWidth && 'w-full',
+        className,
+      )}
       {...props}
     >
       {loading ? <Spinner /> : leftSlot}

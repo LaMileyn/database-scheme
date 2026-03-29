@@ -2,6 +2,22 @@
   "app": {
     "name": "ERD Studio"
   },
+  "sidebar": {
+    "actions": {
+      "new": "Новая",
+      "open": "Открыть"
+    },
+    "tabs": {
+      "dbml": "DBML",
+      "agent": "Агент",
+      "tables": "Таблицы",
+      "relations": "Ссылки",
+      "customTypes": "Пользова. типы",
+      "visual": "Визуал. элем."
+    },
+    "versions": "Versions",
+    "profile": "Профиль"
+  },
   "header": {
     "nav": {
       "actions": "Действия",
