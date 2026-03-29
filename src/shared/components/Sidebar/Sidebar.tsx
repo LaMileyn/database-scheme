@@ -14,7 +14,6 @@ import { useTranslation } from 'react-i18next';
 import { Button } from '../../ui-kit/Button/Button';
 import { IconButton } from '../../ui-kit/Button/IconButton';
 import { useTabs } from '../../hooks/use-tabs';
-import { cn } from '../../utils/cn';
 import { ESidebarTab } from './constants';
 import { SidebarTabContent } from './SidebarTabContent';
 
