@@ -11,11 +11,11 @@ import {
   FiZap,
 } from 'react-icons/fi';
 import { useTranslation } from 'react-i18next';
-import { Button } from '../../ui-kit/Button/Button';
-import { IconButton } from '../../ui-kit/Button/IconButton';
+import { Button } from '../../ui-kit/button/button';
+import { IconButton } from '../../ui-kit/button/icon-button';
 import { useTabs } from '../../hooks/use-tabs';
 import { ESidebarTab } from './constants';
-import { SidebarTabContent } from './SidebarTabContent';
+import { SidebarTabContent } from './sidebar-tab-content';
 
 export const Sidebar = () => {
   const { t } = useTranslation();

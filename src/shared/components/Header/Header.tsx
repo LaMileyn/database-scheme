@@ -1,7 +1,7 @@
 import { type ReactNode } from 'react';
-import { HeaderLogo } from './HeaderLogo';
-import { HeaderNav } from './HeaderNav';
-import { HeaderActions } from './HeaderActions';
+import { HeaderLogo } from './header-logo';
+import { HeaderNav } from './header-nav';
+import { HeaderActions } from './header-actions';
 
 interface HeaderProps {
   centerSlot?: ReactNode;

@@ -1,5 +1,5 @@
-export { Canvas } from './presentation/components/Canvas/Canvas';
-export { HtmlLayer } from './presentation/components/Canvas/HtmlLayer';
+export { Canvas } from './presentation/components/canvas/canvas';
+export { HtmlLayer } from './presentation/components/canvas/html-layer';
 export type { TViewport, TPoint } from './core/model/canvas-models';
 export { MIN_SCALE, MAX_SCALE, DEFAULT_VIEWPORT } from './core/model/canvas-models';
-export { screenToCanvas } from './core/utils/viewport/viewport.utils';
+export { screenToCanvas } from './core/utils/viewport/screen-to-canvas';

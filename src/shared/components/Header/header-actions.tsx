@@ -1,5 +1,5 @@
 import { LuLink, LuUser } from 'react-icons/lu';
-import { Button, IconButton } from '../../ui-kit/Button';
+import { Button, IconButton } from '../../ui-kit/button';
 import { useTranslation } from 'react-i18next';
 import { useOverlays } from '../../hooks/use-overlays';
 import { EOverlayName } from '../../../app/store/overlays-slice';

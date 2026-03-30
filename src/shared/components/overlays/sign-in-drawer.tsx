@@ -1,7 +1,7 @@
 import { EOverlayName, useOverlayIsOpenSelector } from '../../../app/store/overlays-slice';
 import { useOverlays } from '../../hooks/use-overlays';
-import { Overlay } from '../../ui-kit/Overlay';
-import { Button } from '../../ui-kit/Button';
+import { Overlay } from '../../ui-kit/overlay';
+import { Button } from '../../ui-kit/button';
 
 export const SignInDrawer = () => {
   const isOpen = useOverlayIsOpenSelector(EOverlayName.SignIn);

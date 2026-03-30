@@ -1,4 +1,4 @@
-import { useViewportSelector } from '../../../../../app/store/canvas-slice';
+import { useViewportSelector } from '../../../store/canvas-slice';
 import { useCanvasGrid } from '../../../hooks/use-canvas-grid';
 
 export const GridLayer = () => {

@@ -1,7 +1,7 @@
 import { forwardRef, type ButtonHTMLAttributes, type ReactNode } from 'react';
 import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from '../../utils/cn';
-import { Spinner } from '../Spinner/Spinner';
+import { Spinner } from '../spinner/spinner';
 
 const iconButtonVariants = cva(
     'inline-flex items-center justify-center transition-colors cursor-pointer ' +

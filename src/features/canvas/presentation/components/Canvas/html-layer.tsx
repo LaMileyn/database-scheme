@@ -1,6 +1,6 @@
 import { type ReactNode } from 'react';
-import { useViewportSelector } from '../../../../../app/store/canvas-slice';
-import { getCSSTransform } from '../../../core/utils/transform/transform.utils';
+import { useViewportSelector } from '../../../store/canvas-slice';
+import { getCSSTransform } from '../../../core/utils/transform/get-css-transform';
 
 interface HtmlLayerProps {
     children?: ReactNode;

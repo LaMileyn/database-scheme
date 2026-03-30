@@ -1,5 +1,5 @@
 import { useCallback, useRef } from 'react';
-import { useCanvasActions } from '../../../app/store/canvas-slice';
+import { useCanvasActions } from '../store/canvas-slice';
 
 export const useCanvasZoom = () => {
   const { zoom } = useCanvasActions();

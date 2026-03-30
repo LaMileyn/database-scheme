@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import type { TViewport } from '../core/model/canvas-models';
-import { drawDotGrid } from '../core/utils/grid/grid.utils';
+import { drawDotGrid } from '../core/utils/grid/draw-dot-grid';
 
 export const useCanvasGrid = (viewport: TViewport) => {
     const canvasRef = useRef<HTMLCanvasElement>(null);

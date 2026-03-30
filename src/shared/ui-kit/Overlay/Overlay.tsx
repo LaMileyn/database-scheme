@@ -6,12 +6,12 @@ import { backdropVariants, getPanelVariants } from './overlay.animations';
 import { useKeyboard } from '../../hooks/use-keyboard';
 import { useFocusTrap } from '../../hooks/use-focus-trap';
 import { useOutsideClick } from '../../hooks/use-outside-click';
-import { OverlayHeader } from './OverlayHeader';
-import { OverlayTitle } from './OverlayTitle';
-import { OverlayDescription } from './OverlayDescription';
-import { OverlayCloseIcon } from './OverlayCloseIcon';
-import { OverlayContent } from './OverlayContent';
-import { OverlayActions } from './OverlayActions';
+import { OverlayHeader } from './overlay-header';
+import { OverlayTitle } from './overlay-title';
+import { OverlayDescription } from './overlay-description';
+import { OverlayCloseIcon } from './overlay-close-icon';
+import { OverlayContent } from './overlay-content';
+import { OverlayActions } from './overlay-actions';
 
 export type OverlayPosition = 'center' | 'right' | 'left' | 'bottom';
 export type OverlayAnimation = 'fade' | 'slide' | 'scale';

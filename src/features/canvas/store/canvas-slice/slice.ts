@@ -1,8 +1,9 @@
 import { createSlice, type PayloadAction } from '@reduxjs/toolkit';
 import { CANVAS_SLICE_NAME } from './constants';
 import type { TCanvasSliceState } from './types';
-import { DEFAULT_VIEWPORT } from '../../../features/canvas/core/model/canvas-models';
-import { applyPan, applyZoom } from '../../../features/canvas/core/utils/viewport/viewport.utils';
+import { DEFAULT_VIEWPORT } from '../../core/model/canvas-models';
+import { applyPan } from '../../core/utils/viewport/apply-pan';
+import { applyZoom } from '../../core/utils/viewport/apply-zoom';
 
 const initialState: TCanvasSliceState = {
     scale: DEFAULT_VIEWPORT.scale,

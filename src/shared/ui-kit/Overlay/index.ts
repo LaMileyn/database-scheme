@@ -1,2 +1,2 @@
-export { Overlay } from './Overlay';
-export type { OverlayPosition, OverlayAnimation } from './Overlay';
+export { Overlay } from './overlay';
+export type { OverlayPosition, OverlayAnimation } from './overlay';

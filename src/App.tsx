@@ -1,11 +1,14 @@
 import { Outlet } from 'react-router-dom';
-import { OverlayRoot } from './shared/components/overlays/OverlayRoot';
+import { ToastContainer } from 'react-toastify';
+import { OverlayRoot } from './shared/components/overlays/overlay-root';
+import 'react-toastify/dist/ReactToastify.css';
 
 function App() {
   return (
     <>
       <Outlet />
       <OverlayRoot />
+      <ToastContainer position="bottom-right" theme="dark" />
     </>
   );
 }

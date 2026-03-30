@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import { Button } from '../../ui-kit/Button';
+import { Button } from '../../ui-kit/button';
 
 const NAV_KEYS = ['header.nav.actions', 'header.nav.edit', 'header.nav.view', 'header.nav.help'] as const;
 

@@ -1,7 +1,7 @@
 import { useSelector } from 'react-redux';
-import type { RootState } from '../index';
+import type { RootState } from '../../../../app/store/index';
 import { CANVAS_SLICE_NAME } from './constants';
-import type { TViewport } from '../../../features/canvas/core/model/canvas-models';
+import type { TViewport } from '../../core/model/canvas-models';
 
 const selectCanvas = (state: RootState) => state[CANVAS_SLICE_NAME];
 

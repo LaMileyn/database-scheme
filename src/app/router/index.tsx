@@ -1,6 +1,6 @@
 import { createBrowserRouter, Navigate } from 'react-router-dom';
 import App from '../../App';
-import { EditorPage } from '../../pages/editor/EditorPage';
+import { EditorPage } from '../../pages/editor/editor-page';
 
 export enum ERoutePath {
     Home = '/',
@@ -14,7 +14,7 @@ export const router = createBrowserRouter([
         children: [
             {
                 index: true,
-                element:  <Navigate to={ERoutePath.Editor} replace />,
+                element: <Navigate to="/diagrams/default" replace />,
             },
             {
                 path: ERoutePath.Editor,

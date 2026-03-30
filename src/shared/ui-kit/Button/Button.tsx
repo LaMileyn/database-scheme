@@ -1,7 +1,7 @@
 import { forwardRef, type ButtonHTMLAttributes, type ReactNode } from 'react';
 import { cn } from '../../utils/cn';
 import { buttonVariants, type ButtonVariantProps } from './button.variants';
-import { Spinner } from '../Spinner/Spinner';
+import { Spinner } from '../spinner/spinner';
 
 export interface ButtonProps
   extends Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'children'>, ButtonVariantProps {
