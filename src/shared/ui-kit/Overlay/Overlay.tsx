@@ -88,7 +88,6 @@ export const OverlayBase = ({
               initial="hidden"
               animate="visible"
               exit="exit"
-              onClick={(e) => e.stopPropagation()}
             >
               {children}
             </motion.div>

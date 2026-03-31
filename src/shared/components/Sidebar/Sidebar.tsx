@@ -15,32 +15,37 @@ import { Button } from '../../ui-kit/button/button';
 import { IconButton } from '../../ui-kit/button/icon-button';
 import { useTabs } from '../../hooks/use-tabs';
 import { ESidebarTab } from './constants';
-import { SidebarTabContent } from './sidebar-tab-content';
+import { TabContentLayout } from './layouts/tab-content-layout/tab-content-layout';
+import { TablesTab } from '@/features/table/presentation/components/tables-tab';
+import { useMemo } from 'react';
 
 export const Sidebar = () => {
   const { t } = useTranslation();
   const { activeTab, toggleTab, isActive } = useTabs<ESidebarTab>(ESidebarTab.Tables);
 
-  const TABS = [
-    { tab: ESidebarTab.DBML, icon: <FiCode size={18} />, label: t('sidebar.tabs.dbml') },
-    { tab: ESidebarTab.Agent, icon: <FiZap size={18} />, label: t('sidebar.tabs.agent') },
-    { tab: ESidebarTab.Tables, icon: <FiGrid size={18} />, label: t('sidebar.tabs.tables') },
-    {
-      tab: ESidebarTab.Relations,
-      icon: <FiLink2 size={18} />,
-      label: t('sidebar.tabs.relations'),
-    },
-    {
-      tab: ESidebarTab.CustomTypes,
-      icon: <FiFileText size={18} />,
-      label: t('sidebar.tabs.customTypes'),
-    },
-    {
-      tab: ESidebarTab.Visual,
-      icon: <FiLayout size={18} />,
-      label: t('sidebar.tabs.visual'),
-    },
-  ];
+  const TABS = useMemo(
+    () => [
+      { tab: ESidebarTab.DBML, icon: <FiCode size={18} />, label: t('sidebar.tabs.dbml') },
+      { tab: ESidebarTab.Agent, icon: <FiZap size={18} />, label: t('sidebar.tabs.agent') },
+      { tab: ESidebarTab.Tables, icon: <FiGrid size={18} />, label: t('sidebar.tabs.tables') },
+      {
+        tab: ESidebarTab.Relations,
+        icon: <FiLink2 size={18} />,
+        label: t('sidebar.tabs.relations'),
+      },
+      {
+        tab: ESidebarTab.CustomTypes,
+        icon: <FiFileText size={18} />,
+        label: t('sidebar.tabs.customTypes'),
+      },
+      {
+        tab: ESidebarTab.Visual,
+        icon: <FiLayout size={18} />,
+        label: t('sidebar.tabs.visual'),
+      },
+    ],
+    [t],
+  );
 
   const handleNew = () => {
     // TODO: open new diagram
@@ -69,7 +74,7 @@ export const Sidebar = () => {
             size="sm"
             leftSlot={<FiFolder size={18} />}
             text={t('sidebar.actions.open')}
-            className="w-full py-2 text-[10px]"
+            className="py-2 text-[10px]"
             onClick={handleOpen}
           />
         </div>
@@ -84,7 +89,7 @@ export const Sidebar = () => {
               size="sm"
               leftSlot={icon}
               text={label}
-              className={`w-full py-2 text-[10px]${isActive(tab) ? ' bg-accent text-pink-600' : ''}`}
+              className={`w-full py-2 text-[10px]${isActive(tab) ? ' bg-accent text-brand' : ''}`}
               onClick={() => toggleTab(tab)}
             />
           ))}
@@ -106,7 +111,7 @@ export const Sidebar = () => {
           />
         </div>
       </aside>
-      <SidebarTabContent activeTab={activeTab} />
+      <TabContentLayout>{activeTab === ESidebarTab.Tables && <TablesTab />}</TabContentLayout>
     </div>
   );
 };

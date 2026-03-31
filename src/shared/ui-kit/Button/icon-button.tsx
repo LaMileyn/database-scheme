@@ -33,13 +33,15 @@ export interface IconButtonProps
     icon: ReactNode;
     'aria-label': string;
     loading?: boolean;
+    hint?: string;
 }
 
 export const IconButton = forwardRef<HTMLButtonElement, IconButtonProps>(
-    ({ icon, loading, variant, size, className, disabled, ...props }, ref) => (
+    ({ icon, loading, variant, size, className, disabled, hint, ...props }, ref) => (
         <button
             ref={ref}
             disabled={disabled ?? loading}
+            title={hint}
             className={cn(iconButtonVariants({ variant, size }), className)}
             {...props}
         >

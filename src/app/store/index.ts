@@ -1,7 +1,7 @@
 import { configureStore } from '@reduxjs/toolkit';
 import { overlaysSlice } from './overlays-slice';
 import { canvasSlice } from '../../features/canvas/store/canvas-slice';
-import { tablesSlice } from '../../features/entity-table/store/tables-slice';
+import { tablesSlice } from '../../features/table/store/tables-slice';
 
 export const store = configureStore({
     reducer: {

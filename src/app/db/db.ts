@@ -1,5 +1,5 @@
 import Dexie, { type EntityTable } from 'dexie';
-import type { TTableNode } from '../../features/entity-table/core/model/table-models';
+import type { TTableNode } from '../../features/table/core/model/table-models';
 
 export const db = new Dexie('erd-studio') as Dexie & {
     tableNodes: EntityTable<TTableNode, 'id'>;
