@@ -13,12 +13,14 @@ export const drawDotGrid = (
   // Отчищаем канвас на всю его ширину и высоту
   ctx.clearRect(0, 0, width, height);
 
+  // В зависимости от scale - расстояние между точками увеличиватся
   const step = BASE_STEP * viewport.scale;
   const offsetX = ((viewport.translateX % step) + step) % step;
   const offsetY = ((viewport.translateY % step) + step) % step;
 
   ctx.fillStyle = DOT_COLOR;
 
+  // Отрисовываем по гориз/вертикали колличество точек - столько сколько возможно, в зависимости от step
   for (let x = offsetX; x < width; x += step) {
     for (let y = offsetY; y < height; y += step) {
       ctx.beginPath();

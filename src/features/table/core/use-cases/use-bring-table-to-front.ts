@@ -5,7 +5,7 @@ import { useTablesActions, useTablesSelector } from '../../store/tables-slice';
 
 export const useBringTableToFront = () => {
     const { bringTableNodeToFront } = useTablesActions();
-    const { tables } = useTablesSelector();
+    const tables = useTablesSelector();
     const { handleError } = useHandleError();
 
     const bringTableToFront = useCallback(

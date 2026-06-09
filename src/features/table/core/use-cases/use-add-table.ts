@@ -6,7 +6,7 @@ import { createBaseTableNode } from '../utils/create-table/create-base-table-nod
 
 export const useAddTable = () => {
     const { addTableNode, removeTableNode } = useTablesActions();
-    const { tables } = useTablesSelector();
+    const tables = useTablesSelector();
     const { handleError } = useHandleError();
     const [isAdding, setIsAdding] = useState(false);
 

@@ -6,7 +6,7 @@ import { removeColumn } from '../utils/column/remove-column';
 
 export const useDeleteColumn = () => {
     const { removeColumn: removeColumnAction, addColumn } = useTablesActions();
-    const { tables } = useTablesSelector();
+    const tables = useTablesSelector();
     const { handleError } = useHandleError();
     const [isDeleting, setIsDeleting] = useState(false);
 

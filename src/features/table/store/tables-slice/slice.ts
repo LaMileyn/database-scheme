@@ -2,7 +2,7 @@ import { createSlice } from '@reduxjs/toolkit';
 import type { PayloadAction } from '@reduxjs/toolkit';
 import type { TTableNode } from '../../core/model/table-models';
 import type { TColumn } from '../../core/model/column-models';
-import type { TTablesSliceState } from './types';
+import type { TTablesSliceState, TDragOffset } from './types';
 import { TABLES_SLICE_NAME } from './constants';
 import { moveElement } from '../../../../shared/utils/canvas-element/move-element';
 import { bringToFront } from '../../../../shared/utils/canvas-element/bring-to-front';
@@ -11,7 +11,7 @@ import { updateColumn } from '../../core/utils/column/update-column';
 import { removeColumn } from '../../core/utils/column/remove-column';
 import { reorderColumns } from '../../core/utils/column/reorder-columns';
 
-const initialState: TTablesSliceState = { tables: [], status: 'idle', diagramId: null };
+const initialState: TTablesSliceState = { tables: [], status: 'idle', diagramId: null, dragOffsetByTableId: {} };
 
 export const tablesSlice = createSlice({
   name: TABLES_SLICE_NAME,
@@ -68,6 +68,12 @@ export const tablesSlice = createSlice({
       const table = state.tables.find((t) => t.id === payload.tableId);
       if (!table) return;
       table.columns = reorderColumns(table.columns, payload.fromIndex, payload.toIndex);
+    },
+    setTableDragOffset(state, { payload }: PayloadAction<{ id: string } & TDragOffset>) {
+      state.dragOffsetByTableId[payload.id] = { dx: payload.dx, dy: payload.dy };
+    },
+    clearTableDragOffset(state, { payload }: PayloadAction<string>) {
+      delete state.dragOffsetByTableId[payload];
     },
   },
 });

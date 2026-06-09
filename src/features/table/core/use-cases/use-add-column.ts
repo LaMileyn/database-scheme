@@ -7,7 +7,7 @@ import type { TColumn } from '../model/column-models';
 
 export const useAddColumn = () => {
     const { addColumn: addColumnAction, removeColumn } = useTablesActions();
-    const { tables } = useTablesSelector();
+    const tables = useTablesSelector();
     const { handleError } = useHandleError();
     const [isAdding, setIsAdding] = useState(false);
 

@@ -4,6 +4,8 @@ import { useCanvasZoom } from '../../../hooks/use-canvas-zoom';
 import { GridLayer } from './grid-layer';
 import { HtmlLayer } from './html-layer';
 import { CanvasToolbar } from '../canvas-toolbar/canvas-toolbar';
+import { RelationsLayer } from '../../../../relation/presentation/components/relations-layer/relations-layer';
+import { DraftRelationLayer } from '../../../../relation/presentation/components/draft-relation-layer/draft-relation-layer';
 
 interface CanvasProps {
     children?: ReactNode;
@@ -23,6 +25,8 @@ export const Canvas = ({ children }: CanvasProps) => {
             onWheel={onWheel}
         >
             <GridLayer />
+            <RelationsLayer />
+            <DraftRelationLayer />
             <HtmlLayer>{children}</HtmlLayer>
             <CanvasToolbar />
         </div>

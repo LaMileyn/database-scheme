@@ -1,11 +1,13 @@
 import { useEffect } from 'react';
 import { db } from '../../../../app/db/db';
 import { useHandleError } from '../../../../shared/hooks/use-handle-error';
-import { useTablesActions, useTablesSelector } from '../../store/tables-slice';
+import { useTablesActions, useTablesSelector, useTablesStatusSelector, useTablesDiagramIdSelector } from '../../store/tables-slice';
 
 export const useGetTables = (diagramId: string) => {
     const { setTables, setTablesStatus } = useTablesActions();
-    const { tables, status, diagramId: loadedDiagramId } = useTablesSelector();
+    const tables = useTablesSelector();
+    const status = useTablesStatusSelector();
+    const loadedDiagramId = useTablesDiagramIdSelector();
     const { handleError } = useHandleError();
 
     useEffect(() => {

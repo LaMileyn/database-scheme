@@ -1,4 +1,4 @@
-import type { TPosition } from './common';
+import type { TPosition } from '../../../table/core/model/common';
 
 export type TRelationType = 'one-to-one' | 'one-to-many' | 'many-to-one' | 'many-to-many';
 export type TRelationLineStyle = 'solid' | 'dashed';

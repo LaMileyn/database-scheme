@@ -7,7 +7,7 @@ import type { TColumn } from '../model/column-models';
 
 export const useUpdateColumn = () => {
     const { updateColumn: updateColumnAction } = useTablesActions();
-    const { tables } = useTablesSelector();
+    const tables = useTablesSelector();
     const { handleError } = useHandleError();
 
     const updateTableColumn = useCallback(
